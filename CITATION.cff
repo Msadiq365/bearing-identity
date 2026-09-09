@@ -10,7 +10,7 @@ authors:
     affiliation: Federal University of Technology Babura, Nigeria
     email: msadiq.mec@futb.edu.ng
 license: MIT
-repository-code: 'https://github.com/USERNAME/bearing-identity'
+repository-code: 'https://github.com/Msadiq365/bearing-identity.git'
 keywords:
   - bearing fault diagnosis
   - condition monitoring
