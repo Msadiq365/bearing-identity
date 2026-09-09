@@ -172,10 +172,7 @@ See `CITATION.cff`. Please also cite the two datasets:
 
 - Case Western Reserve University Bearing Data Center.
   https://engineering.case.edu/bearingdatacenter
-- Lessmeier C, Kimotho JK, Zimmer D, Sextro W. Condition monitoring of bearing
-  damage in electromechanical drive systems by using motor current signals of
-  electric motors: a benchmark data set for data-driven classification.
-  European Conference of the PHM Society, 2016.
+- C. Lessmeier, J. Kimotho, D. Zimmer, and W. Sextro, “Condition Monitoring of Bearing Damage in Electromechanical Drive Systems by Using Motor Current Signals of Electric Motors: A Benchmark Data Set for Data-Driven Classification,” Jul. 2016.
 
 ---
 
