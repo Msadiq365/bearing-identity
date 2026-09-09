@@ -1,0 +1,20 @@
+# data: not redistributed, download from the sources in the README
+data/
+*.mat
+*.csv
+!docs/*.csv
+
+# generated outputs
+step1_results/
+step2_results/
+step2b_results/
+step2b_undersample/
+cwru_severity_results/
+figures/
+*.json
+!docs/*.json
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

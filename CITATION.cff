@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: >-
+  Code for "Bearing identity dominates fault information in vibration
+  features: evidence from held-out-bearing evaluation"
+message: If you use this software, please cite the paper.
+type: software
+authors:
+  - family-names: Sadiq
+    given-names: Muawiya
+    affiliation: Federal University of Technology Babura, Nigeria
+    email: msadiq.mec@futb.edu.ng
+license: MIT
+repository-code: 'https://github.com/USERNAME/bearing-identity'
+keywords:
+  - bearing fault diagnosis
+  - condition monitoring
+  - evaluation methodology
+  - domain generalisation
+  - envelope analysis
