@@ -26,7 +26,7 @@ CWRU and Paderborn datasets, under partitions that withhold whole bearings.
 ## Setup
 
 ```
-git clone https://github.com/USERNAME/bearing-identity
+git clone https://github.com/Msadiq365/bearing-identity.git
 cd bearing-identity
 pip install -r requirements.txt
 ```
