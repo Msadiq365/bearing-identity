@@ -10,6 +10,7 @@ authors:
     affiliation: Federal University of Technology Babura, Nigeria
     email: msadiq.mec@futb.edu.ng
 version: 1.0.0
+doi: 10.5281/zenodo.25255214
 date-released: '2026-12-15'
 license: MIT
 repository-code: 'https://github.com/Msadiq365/bearing-identity'
