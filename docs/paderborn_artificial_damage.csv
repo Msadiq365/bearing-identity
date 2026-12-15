@@ -1,0 +1,7 @@
+bearing,ring,manufacturer,damage_method,length_mm,width_mm,depth_mm,extent,source
+KA01,outer,MTK,EDM,0.25,full width,1,1,Paderborn bearing data sheet KA01
+KI01,inner,MTK,not recorded,0.25,full width,1,1,Paderborn bearing data sheet KI01 (geometry identical to KA01)
+KA03,outer,MTK,electric engraver,3,2,,2,Paderborn bearing data sheet KA03
+KI03,inner,MTK,electric engraver,<2,<1,,1,Paderborn bearing data sheet KI03
+KA05,outer,IBU,electric engraver,1,1,,1,Paderborn bearing data sheet KA05
+KI05,inner,IBU,electric engraver,1,1,,1,Paderborn bearing data sheet KI05

@@ -14,7 +14,8 @@ Three transfer tasks, hardest last:
 
 T3 is the cleanest experiment in the set: same rig, same sensor, same speeds,
 same operating conditions. The only thing that changes is whether the damage
-was cut with EDM or grown by accelerated lifetime testing.
+was made artificially (EDM or electric engraver) or grown by accelerated
+lifetime testing.
 
 Within-domain baselines are also reported, so every transfer number has an
 upper bound to be read against.

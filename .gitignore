@@ -1,5 +1,6 @@
 # data: not redistributed, download from the sources in the README
-data/
+data/*
+!data/README.md
 *.mat
 *.csv
 !docs/*.csv
@@ -18,3 +19,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
+
+# CNN probe outputs
+cnn_segments.npz
+cnn_identity_log.txt
+quick_cnn_identity_*
+*.npz

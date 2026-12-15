@@ -1,19 +1,23 @@
 cff-version: 1.2.0
 title: >-
-  Code for "Bearing identity dominates fault information in vibration
-  features: evidence from held-out-bearing evaluation"
-message: If you use this software, please cite the paper.
+  Code for "Do vibration features encode the fault or the bearing? A direct
+  identity probe with held-out-bearing and cross-machine tests"
+message: If you use this software, please cite it as below.
 type: software
 authors:
   - family-names: Sadiq
     given-names: Muawiya
     affiliation: Federal University of Technology Babura, Nigeria
     email: msadiq.mec@futb.edu.ng
+version: 1.0.0
+date-released: '2026-12-15'
 license: MIT
-repository-code: 'https://github.com/Msadiq365/bearing-identity.git'
+repository-code: 'https://github.com/Msadiq365/bearing-identity'
 keywords:
   - bearing fault diagnosis
   - condition monitoring
   - evaluation methodology
-  - domain generalisation
+  - data leakage
+  - shortcut learning
   - envelope analysis
+  - convolutional neural network
