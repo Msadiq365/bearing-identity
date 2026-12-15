@@ -1,10 +1,8 @@
-# Do vibration features encode the fault or the bearing?
+# Probe-based separation of bearing identity and fault information
 
-Code and analysis pipeline for the paper *Do vibration features encode the
-fault or the bearing? A direct identity probe with held-out-bearing and
-cross-machine tests* (submitted to Measurement).
+Code and analysis pipeline for the paper *Probe-based separation of bearing identity and fault information in vibration-based diagnosis* (submitted to Measurement).
 
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI.svg)](https://doi.org/ZENODO_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25255214.svg)](https://doi.org/10.5281/zenodo.25255214)
 
 Muawiya Sadiq, Department of Mechanical Engineering, Federal University of
 Technology Babura, Nigeria. `msadiq.mec@futb.edu.ng`
@@ -207,7 +205,7 @@ Python 3.11, Windows.
 ## Citation
 
 See `CITATION.cff`. An archived release of this repository is on Zenodo:
-https://doi.org/ZENODO_DOI. Please also cite the two datasets:
+https://doi.org/10.5281/zenodo.25255214. Please also cite the two datasets:
 
 - Case Western Reserve University Bearing Data Center.
   https://engineering.case.edu/bearingdatacenter

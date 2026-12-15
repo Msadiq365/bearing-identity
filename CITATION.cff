@@ -1,7 +1,6 @@
 cff-version: 1.2.0
 title: >-
-  Code for "Do vibration features encode the fault or the bearing? A direct
-  identity probe with held-out-bearing and cross-machine tests"
+  Code for "Probe-based separation of bearing identity and fault information in vibration-based diagnosis"
 message: If you use this software, please cite it as below.
 type: software
 authors:
