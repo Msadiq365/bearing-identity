@@ -1,6 +1,6 @@
-# Probe-based separation of bearing identity and fault information
+# Probe-based measurement of bearing identity and fault information
 
-Code and analysis pipeline for the paper *Probe-based separation of bearing identity and fault information in vibration-based diagnosis* (submitted to Measurement).
+Code and analysis pipeline for the paper *Probe-based measurement of bearing identity and fault information in vibration-based diagnosis* (submitted to Measurement).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25255214.svg)](https://doi.org/10.5281/zenodo.25255214)
 

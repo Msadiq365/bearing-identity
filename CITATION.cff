@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: >-
-  Code for "Probe-based separation of bearing identity and fault information in vibration-based diagnosis"
+  Code for "Probe-based measurement of bearing identity and fault information in vibration-based diagnosis"
 message: If you use this software, please cite it as below.
 type: software
 authors:
